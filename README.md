@@ -10,7 +10,7 @@
 
 ```powershell
 # 项目级（推荐）：在项目根目录执行
-git clone <本仓库地址> skills-release
+git clone https://github.com/Rowan0058/matlab-simulink-agent-skills.git skills-release
 Copy-Item -Recurse skills-release\skills\* .agents\skills\
 ```
 
