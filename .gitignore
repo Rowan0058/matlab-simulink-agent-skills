@@ -1,0 +1,21 @@
+# Python / MATLAB 运行产物
+__pycache__/
+*.pyc
+*.asv
+*.slxc
+*.slx.r*
+slprj/
+
+# 本机编辑与系统文件
+.DS_Store
+Thumbs.db
+*.swp
+
+# 不纳入仓库的本地素材与模型权重
+*.mp4
+*.wav
+*.flac
+*.ckpt
+*.pth
+*.onnx
+*.safetensors
